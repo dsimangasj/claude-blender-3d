@@ -15,7 +15,7 @@ Hecho por **IA en casa** (@iaencasa1007 en TikTok y YouTube).
 | Carpeta o archivo | Qué es |
 |---|---|
 | `.mcp.json` | La conexión entre Claude Code y Blender, con versión fija, sin telemetría y en modo seguro. |
-| `.claude/skills/blender-en-casa/` | La skill `/blender-en-casa`: el método para que Claude construya los planos. |
+| `.claude/skills/finn-x-blender-mcp/` | El kit de animación de @finnardley (incluido con su permiso). Se usa con `/finn-x-blender-mcp`. |
 | `CLAUDE.md` | Las reglas de trabajo que Claude lee al abrir la carpeta: solo Blender, fotograma de prueba antes del vídeo, dónde guardar, etc. |
 | `planos/` | Las cuatro escenas de Blender: `globo`, `contador`, `huella` y `codigo-6-cifras`. |
 | `ejemplos/descripciones-de-planos.md` | Cómo describí cada plano. Sirve de plantilla para los tuyos. |
@@ -24,7 +24,7 @@ Hecho por **IA en casa** (@iaencasa1007 en TikTok y YouTube).
 | `short/montar.py` | Monta el Short: corta tu voz en frases, une los planos a su ritmo y pone los subtítulos palabra a palabra. |
 | `datos/` | Mapa de países de Natural Earth (dominio público). |
 
-**Lo que no está aquí:** el kit de animación de @finnardley, que es suyo y lo reparte él, gratis. No te hace falta: el repositorio trae su propia skill (paso 4).
+**El kit de @finnardley** está incluido con su permiso. Es suyo: su licencia y sus condiciones son las de él, no las de este repositorio.
 
 ---
 
@@ -75,35 +75,29 @@ El conector deja a Claude manejar Blender. Es de código abierto: [github.com/ah
    - `BLENDER_MCP_SAFE_MODE`: el código que Claude ejecuta en Blender no puede tocar archivos ni programas de fuera.
 4. Pídele: «Comprueba que estás conectado a Blender». Si te dice tu versión de Blender, ya está.
 
-## Paso 4. La skill: lo que le enseña a Claude a hacer planos
-Una skill es un archivo de instrucciones que Claude sigue cuando la llamas con `/`. Este repositorio trae una propia, en español: **`/blender-en-casa`** (en `.claude/skills/blender-en-casa/SKILL.md`). Recoge el método con el que hice estos planos:
-- planificar el plano antes de construirlo;
-- el estilo que se lee bien en un móvil (tarjetas, textos, luces, brillo);
-- contadores, mapas y globos;
-- el fotograma de prueba;
-- el render y la cámara lenta.
+## Paso 4. El kit de animación de @finnardley
+El kit es lo que le enseña a Claude a hacer planos bonitos: luces, cámaras, materiales, tipos de plano y cómo animarlos. Es de **@finnardley**, está en inglés y es gratuito. **Viene incluido en este repositorio con su permiso**, en `.claude/skills/finn-x-blender-mcp/`. El original está en su web, https://finnardley.com, y en su post: https://x.com/finnardley/status/2129838905730228280
 
-No tienes que instalar nada: al abrir Claude Code en la carpeta, escribe `/` y comprueba que aparece **`/blender-en-casa`**.
-
-> **Para ser exactos:** los cuatro planos de este repositorio los hice con el kit de **@finnardley** (en inglés, gratis y con muchos más estilos: Ricks Clips, Roblox, Minecraft, infografías…). `/blender-en-casa` resume, con mis palabras, lo que aprendí haciéndolos. Para planos como estos te sirve; si quieres más estilos, su kit se consigue en **https://finnardley.com**: allí pegas el enlace de su post (**https://x.com/finnardley/status/2129838905730228280**) y lo desbloqueas siguiéndole en X. Se guarda como `.claude/skills/finn-x-blender-mcp/SKILL.md` y se llama con `/finn-x-blender-mcp`, de la misma forma que el paso 5.
+No tienes que instalar nada: al abrir Claude Code en la carpeta, escribe `/` y comprueba que aparece **`/finn-x-blender-mcp`**.
 
 ## Paso 5. Describe el plano y aprueba un fotograma
 Así es como lo uso yo, y como lo indica el `CLAUDE.md` de este repositorio.
 
-**1. Llama a la skill y describe el plano.** Empieza el mensaje con `/blender-en-casa` y describe el plano en español, sin prisa. Cuanto más concreto, mejor: formato, duración, qué se ve, qué se mueve y cuándo, colores y textos exactos. Por ejemplo:
+**1. Llama al kit y describe el plano.** Empieza el mensaje con `/finn-x-blender-mcp`, pide la ruta solo Blender y describe el plano en español, sin prisa. Cuanto más concreto, mejor: formato, duración, qué se ve, qué se mueve y cuándo, colores y textos exactos. Por ejemplo:
 
 ```
-/blender-en-casa Plano vertical 1080x1920 de 3 segundos. Una tarjeta de cristal oscuro
-con borde azul brillante y el título "Coste en IA de vídeo". Los números caen rodando
-desde 999 € y se paran en "0 €", que se pone verde. Debajo, "Renderizado en tu propio PC".
+/finn-x-blender-mcp Ruta solo Blender, sin generadores de pago.
+Plano vertical 1080x1920 de 3 segundos. Una tarjeta de cristal oscuro con borde azul
+brillante y el título "Coste en IA de vídeo". Los números caen rodando desde 999 € y se
+paran en "0 €", que se pone verde. Debajo, "Renderizado en tu propio PC".
 Guárdalo en planos/contador/.
 ```
 
 En `ejemplos/descripciones-de-planos.md` tienes las descripciones de los cuatro planos de este repositorio.
 
-**2. Lee el plan que te propone.** Claude te escribe qué se ve, qué se mueve y en qué fotograma, y dónde lo guardará. Apruébalo o cámbialo antes de que empiece a construir.
+**2. Lee lo que te propone.** El kit tiene secciones por tipo de plano (mapas y números, tarjetas de interfaz, objetos, mundos…). Claude elige la que encaja y te explica cómo lo va a construir. Apruébalo o cámbialo antes de que empiece.
 
-**3. Todo sale de Blender.** Ni la skill ni el `CLAUDE.md` usan generadores de vídeo, imagen o voz de pago. Si usas el kit de Finn, que también ofrece esas rutas, pide siempre «ruta solo Blender, sin generadores de pago».
+**3. Pide siempre la ruta «solo Blender».** El kit también ofrece rutas con generadores de vídeo, imagen o voz de pago. No hacen falta: con «ruta solo Blender, sin generadores de pago» todo sale de Blender. El `CLAUDE.md` ya se lo recuerda.
 
 **4. Aprueba un fotograma de prueba.** Claude construye la escena y renderiza **un solo fotograma** en vertical con EEVEE, el motor rápido. Corrige sobre él («el texto más arriba», «el borde menos brillante», «la Tierra más inclinada») hasta que te guste. Así no tiras renders enteros.
 
@@ -150,10 +144,10 @@ Los planos salen sin sonido. Graba la voz con el móvil, **de un tirón y dejand
 - **Nada de logos, marcas ni personajes de otros.** Haz cosas tuyas.
 
 ## Créditos
-- Los planos de ejemplo se hicieron con el kit de animación de **@finnardley** (https://finnardley.com, post: https://x.com/finnardley/status/2129838905730228280). No está incluido; `/blender-en-casa` es una skill propia.
+- Kit de animación: **@finnardley**, incluido con su permiso (https://finnardley.com · https://x.com/finnardley/status/2129838905730228280).
 - Conector: [blender-mcp](https://github.com/ahujasid/blender-mcp) / `mcp-for-blender`.
 - Mapa: [Natural Earth](https://www.naturalearthdata.com), dominio público.
 - Transcripción: [faster-whisper](https://github.com/SYSTRAN/faster-whisper).
 
 ## Licencia
-El código y las escenas de este repositorio son MIT (ver `LICENSE`). El kit de @finnardley no forma parte de este repositorio y tiene sus propias condiciones.
+El código y las escenas de este repositorio son MIT (ver `LICENSE`). El kit de `.claude/skills/finn-x-blender-mcp/` es de @finnardley, está incluido con su permiso y no está bajo la licencia MIT.

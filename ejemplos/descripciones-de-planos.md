@@ -1,6 +1,6 @@
 # Descripciones de los cuatro planos
 
-Así describí cada plano antes de que Claude lo construyera. Úsalas como plantilla: empieza con `/blender-en-casa` y di dónde guardarlo. (Los originales se hicieron con el kit de @finnardley; si lo tienes, cambia el comando por `/finn-x-blender-mcp` y añade «ruta solo Blender, sin generadores de pago».)
+Así describí cada plano antes de que Claude lo construyera. Úsalas como plantilla: empieza con `/finn-x-blender-mcp`, pide la ruta solo Blender y di dónde guardarlo.
 
 Las escenas terminadas están en `planos/`. Ábrelas en Blender para ver cómo están hechas.
 
@@ -8,7 +8,7 @@ Las escenas terminadas están en `planos/`. Ábrelas en Blender para ver cómo e
 
 ## Globo con Europa (8 s) · `planos/globo/`
 ```
-/blender-en-casa
+/finn-x-blender-mcp Ruta solo Blender, sin generadores de pago.
 Plano vertical 1080x1920 de 8 segundos. Fondo verde azulado oscuro. Una Tierra estilizada:
 océano oscuro, continentes gris claro con fronteras finas y un halo de atmósfera suave en
 el borde iluminado. La Tierra gira despacio hasta dejar Europa de frente, inclinada como en
@@ -21,7 +21,7 @@ Notas: las texturas del mapa se crean con `scripts/rasterizar.py`. Las primeras 
 
 ## Contador a 0 € (3 s) · `planos/contador/`
 ```
-/blender-en-casa
+/finn-x-blender-mcp Ruta solo Blender, sin generadores de pago.
 Plano vertical 1080x1920 de 3 segundos. Fondo azul oscuro con haces de luz suaves. Una
 tarjeta de cristal oscuro con borde azul brillante. Arriba, el título "Coste en IA de
 vídeo". En el centro, números grandes que caen rodando desde 999 € y se paran en "0 €"
@@ -32,7 +32,7 @@ Guárdalo en planos/contador/.
 
 ## Huella (3 s) · `planos/huella/`
 ```
-/blender-en-casa
+/finn-x-blender-mcp Ruta solo Blender, sin generadores de pago.
 Plano vertical 1080x1920 de 3 segundos. Un panel tipo móvil, oscuro, con una pantalla azul.
 Una huella dactilar de líneas blancas se dibuja y una barra de luz cian la recorre de arriba
 abajo. Debajo, "Escaneando..." y "Verificando tu identidad". Aparecen tres etiquetas
@@ -44,7 +44,7 @@ Guárdalo en planos/huella/.
 
 ## Código de 6 cifras (3 s) · `planos/codigo-6-cifras/`
 ```
-/blender-en-casa
+/finn-x-blender-mcp Ruta solo Blender, sin generadores de pago.
 Plano vertical 1080x1920 de 3 segundos. Una tarjeta de cristal oscuro con un candado 3D
 arriba. Título "Código de 6 cifras" y debajo "Introduce el código de verificación que te
 hemos enviado por SMS". Seis casillas que se rellenan una a una con 6 3 1 4 8 2, con un
