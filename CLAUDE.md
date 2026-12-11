@@ -3,7 +3,7 @@
 Proyecto para crear planos y Shorts animados en 3D con Blender, controlado por Claude a través del conector Blender MCP. Todo en local y sin servicios de pago por vídeo. Responde en español.
 
 ## Qué hay aquí
-- `.claude/skills/finn-x-blender-mcp/SKILL.md`: el kit de animación de @finnardley, incluido con su permiso. Se invoca con `/finn-x-blender-mcp`.
+- `.claude/skills/finn-x-blender-mcp/SKILL.md`: el kit de animación de @finnardley. No viene en el repositorio: cada persona lo descarga de su web (ver README, paso 4). Se invoca con `/finn-x-blender-mcp`.
 - `planos/<nombre>/`: una carpeta por plano, con el `.blend`, los fotogramas y el MP4.
 - `scripts/` y `short/`: transcripción de la voz y montaje del Short con ffmpeg.
 

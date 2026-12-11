@@ -15,7 +15,6 @@ Hecho por **IA en casa** (@iaencasa1007 en TikTok y YouTube).
 | Carpeta o archivo | Qué es |
 |---|---|
 | `.mcp.json` | La conexión entre Claude Code y Blender, con versión fija, sin telemetría y en modo seguro. |
-| `.claude/skills/finn-x-blender-mcp/` | El kit de animación de @finnardley (incluido con su permiso). Se usa con `/finn-x-blender-mcp`. |
 | `CLAUDE.md` | Las reglas de trabajo que Claude lee al abrir la carpeta: solo Blender, fotograma de prueba antes del vídeo, dónde guardar, etc. |
 | `planos/` | Las cuatro escenas de Blender: `globo`, `contador`, `huella` y `codigo-6-cifras`. |
 | `ejemplos/descripciones-de-planos.md` | Cómo describí cada plano. Sirve de plantilla para los tuyos. |
@@ -24,7 +23,7 @@ Hecho por **IA en casa** (@iaencasa1007 en TikTok y YouTube).
 | `short/montar.py` | Monta el Short: corta tu voz en frases, une los planos a su ritmo y pone los subtítulos palabra a palabra. |
 | `datos/` | Mapa de países de Natural Earth (dominio público). |
 
-**El kit de @finnardley** está incluido con su permiso. Es suyo: su licencia y sus condiciones son las de él, no las de este repositorio.
+**Lo que no está aquí:** el kit de animación de @finnardley. Es suyo y se descarga gratis en su web (paso 4).
 
 ---
 
@@ -75,10 +74,26 @@ El conector deja a Claude manejar Blender. Es de código abierto: [github.com/ah
    - `BLENDER_MCP_SAFE_MODE`: el código que Claude ejecuta en Blender no puede tocar archivos ni programas de fuera.
 4. Pídele: «Comprueba que estás conectado a Blender». Si te dice tu versión de Blender, ya está.
 
-## Paso 4. El kit de animación de @finnardley
-El kit es lo que le enseña a Claude a hacer planos bonitos: luces, cámaras, materiales, tipos de plano y cómo animarlos. Es de **@finnardley**, está en inglés y es gratuito. **Viene incluido en este repositorio con su permiso**, en `.claude/skills/finn-x-blender-mcp/`. El original está en su web, https://finnardley.com, y en su post: https://x.com/finnardley/status/2129838905730228280
+## Paso 4. Descarga el kit de animación de @finnardley
+El kit es lo que le enseña a Claude a hacer planos bonitos: luces, cámaras, materiales, tipos de plano y cómo animarlos. Es de **@finnardley**, está en inglés y es gratuito. Se descarga en su web:
+- Web: **https://finnardley.com**
+- Post del kit: **https://x.com/finnardley/status/2129838905730228280**
 
-No tienes que instalar nada: al abrir Claude Code en la carpeta, escribe `/` y comprueba que aparece **`/finn-x-blender-mcp`**.
+En su web te pide el enlace de ese post y que le sigas en X para desbloquear la descarga.
+
+Cuando lo tengas:
+1. Crea en la carpeta del repositorio la ruta **`.claude/skills/finn-x-blender-mcp/`**.
+2. Guarda dentro el archivo del kit con el nombre **`SKILL.md`**.
+3. Cierra y vuelve a abrir Claude Code en la carpeta. Escribe `/` y comprueba que aparece **`/finn-x-blender-mcp`**.
+
+La carpeta queda así:
+```
+claude-blender-3d/
+├── .claude/skills/finn-x-blender-mcp/SKILL.md   ← el kit (lo pones tú)
+├── .mcp.json
+├── CLAUDE.md
+├── planos/ ...
+```
 
 ## Paso 5. Describe el plano y aprueba un fotograma
 Así es como lo uso yo, y como lo indica el `CLAUDE.md` de este repositorio.
@@ -144,10 +159,10 @@ Los planos salen sin sonido. Graba la voz con el móvil, **de un tirón y dejand
 - **Nada de logos, marcas ni personajes de otros.** Haz cosas tuyas.
 
 ## Créditos
-- Kit de animación: **@finnardley**, incluido con su permiso (https://finnardley.com · https://x.com/finnardley/status/2129838905730228280).
+- Kit de animación: **@finnardley** (https://finnardley.com · https://x.com/finnardley/status/2129838905730228280). No incluido.
 - Conector: [blender-mcp](https://github.com/ahujasid/blender-mcp) / `mcp-for-blender`.
 - Mapa: [Natural Earth](https://www.naturalearthdata.com), dominio público.
 - Transcripción: [faster-whisper](https://github.com/SYSTRAN/faster-whisper).
 
 ## Licencia
-El código y las escenas de este repositorio son MIT (ver `LICENSE`). El kit de `.claude/skills/finn-x-blender-mcp/` es de @finnardley, está incluido con su permiso y no está bajo la licencia MIT.
+El código y las escenas de este repositorio son MIT (ver `LICENSE`). El kit de @finnardley no forma parte de este repositorio.
